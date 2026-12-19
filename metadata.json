@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Traffic Congestion Management",
+  "description": "Soft Computing traffic signal optimization using an Artificial Neural Network (ANN) congestion predictor and Mamdani Fuzzy Logic controller with live four-way junction simulation and benchmark evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
